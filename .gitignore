@@ -1,0 +1,8 @@
+.venv
+models/embedder_arcface.onnx
+
+# Private: face photos, face data and activity logs
+data/
+
+__pycache__/
+*.pyc
